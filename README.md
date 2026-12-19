@@ -1,6 +1,5 @@
 # ERP
 
-- [ERP](erp.md) ERP
-- [Hardware Store](HardwareStore.md)
+- [Hardware Store](HardwareStore.md) Hardware Store
 
 
